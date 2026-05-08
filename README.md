@@ -1,16 +1,31 @@
-## Hi there 👋
+# Michael Magliulo
 
-<!--
-**michaelmagliulo/michaelmagliulo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical operations and systems-focused professional interested in:
 
-Here are some ideas to get you started:
+- operational intelligence
+- infrastructure reliability
+- workflow automation
+- enterprise reporting systems
+- AI-assisted operational tooling
+- self-hosted infrastructure
+- scalable technical operations
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Areas of Interest
+
+- workflow automation and orchestration
+- Docker and containerized services
+- operational monitoring and alerting
+- AI-assisted classification and summarization systems
+- infrastructure resilience and failover design
+- practical tooling for operational environments
+
+## Selected Projects
+
+### FamilyForest
+Prototype application focused on helping children recognize and learn family relationships through visual association and memory workflows.
+
+### Homelab & Infrastructure
+Self-hosted environment supporting containerized services, monitoring, automation workflows, failover testing, and operational tooling experimentation.
+
+### AI Workflow Experiments
+Exploration of local AI-assisted ingestion, classification, summarization, and operational intelligence workflows using local models and automation pipelines.
